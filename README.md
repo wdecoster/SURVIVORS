@@ -27,7 +27,29 @@ filtering, annotation, statistics) is not in scope here.
 
 ## Install
 
-Requires a recent Rust toolchain (edition 2024).
+### Pre-built binaries (recommended)
+
+Each tagged release on the
+[Releases page](https://github.com/wdecoster/SURVIVORS/releases) attaches
+ready-to-run binaries:
+
+| asset | use on |
+| ----- | ------ |
+| `SURVIVORS-linux-musl` | any Linux distribution (statically linked, no glibc dependency) |
+| `SURVIVORS-linux`      | Linux with reasonably recent glibc |
+| `SURVIVORS-macos`      | macOS |
+
+Download the appropriate file, make it executable, and run:
+
+```bash
+curl -L -o SURVIVORS https://github.com/wdecoster/SURVIVORS/releases/latest/download/SURVIVORS-linux-musl
+chmod +x SURVIVORS
+./SURVIVORS --help
+```
+
+### From source
+
+Requires a recent Rust toolchain (edition 2024, i.e. Rust 1.85 or later).
 
 ```bash
 git clone https://github.com/wdecoster/SURVIVORS
