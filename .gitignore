@@ -1,0 +1,6 @@
+/target
+
+# Local test data (symlinked outside the repo)
+*.vcf
+*.vcf.gz
+*.vcf.bgz

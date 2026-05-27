@@ -1,0 +1,24 @@
+[package]
+name = "survivors"
+version = "0.1.0"
+edition = "2024"
+description = "Structural variant VCF merging with proper BND handling. Rust rewrite of SURVIVOR merge."
+repository = "https://github.com/wdecoster/SURVIVORS"
+license = "MIT"
+readme = "README.md"
+keywords = ["bioinformatics", "vcf", "structural-variants", "sv", "merge"]
+categories = ["command-line-utilities", "science"]
+
+[lib]
+name = "survivors"
+path = "src/lib.rs"
+
+[[bin]]
+name = "SURVIVORS"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4.6.1", features = ["derive"] }
+flate2 = "1.1.9"
+noodles-vcf = "0.88.0"
+thiserror = "2.0.18"
